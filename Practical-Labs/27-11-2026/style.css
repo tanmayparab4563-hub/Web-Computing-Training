@@ -1,0 +1,76 @@
+body {
+  background-color: beige;
+}
+
+h1 {
+  background-color: aqua;
+  color: rgb(13, 43, 216);
+}
+
+/*p#p1  {
+  color: rgb(224, 16, 16);
+}
+
+p#p2 {
+  color: darkorange;
+}
+
+p#p3 {
+    color: blue;
+}
+
+p#p4 {
+    color: rgb(129, 8, 234);
+}*/
+
+/* .even{
+    background-color: aqua;
+    font-size: larger;
+}
+
+.odd{
+    background-color: crimson;
+    font-size: larger;
+}  */
+
+/* div div p{
+    color: rgba(0, 255, 8, 0.951);
+    font-size: larger;
+} */
+
+/* body > div > p {
+    background-color: aqua;
+    color: crimson;
+}
+
+h3#heading{
+    font-size: larger;
+    color: aqua;
+}
+
+h3.Language{
+    color: blueviolet;
+    font-size: xx-large;
+} */
+
+/* div>p:first-child{
+    color: crimson;
+}
+
+div>p:last-child{
+    color: blue;
+}  
+
+div>p:nth-child(2){
+    color: brown;
+} */
+
+div>p:nth-of-type(even){
+    font-size: larger;
+    color: rgb(254, 1, 52);
+}
+
+div>p:nth-of-type(odd){
+    font-size: larger;
+    color: rgb(5, 242, 1);
+}

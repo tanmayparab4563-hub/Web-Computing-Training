@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+node_modules/
+__pycache__/
+.venv/
+venv/
+Practical-Labs/02-12-2026/Tanmay_Parab_Photo.png

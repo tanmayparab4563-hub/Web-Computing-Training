@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Title</title>
+  <link rel="icon" href="https://wikipedia.org">
+</head>
+
+<body>
+
+  <!-- Form 1 -->
+  <h1>FORM NO 1</h1>
+  <form onsubmit="alert('Form 1 submitted successfully!'); return false;">
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname" placeholder="Enter your First Name" required><br><br>
+
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname" placeholder="Enter your Last Name" required><br><br><br>
+
+    <input type="submit" value="Submit"><br><br>
+    <input type="reset" value="Reset">
+  </form>
+
+  <hr>
+
+  <!-- Form 2 -->
+  <h2>FORM NO 2</h2>
+  <form onsubmit="alert('Form 2 submitted successfully!'); return false;">
+    <label for="fullname">Full name:</label><br>
+    <input type="text" id="fullname" name="fullname" placeholder="Enter your Full Name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter your Email" required><br><br>
+
+    <label for="pwd">Password:</label><br>
+    <input type="password" id="pwd" name="pwd" placeholder="Enter Password" required><br><br>
+
+    <label for="num">Number:</label><br>
+    <input type="number" id="num" name="num" placeholder="Enter a Number" required><br><br>
+
+    <label for="website">Website URL:</label><br>
+    <input type="url" id="website" name="website" placeholder="https://example.com" required><br><br>
+
+    <input type="submit" value="Submit"><br><br>
+    <input type="reset" value="Reset">
+  </form>
+
+  <hr>
+
+  <!-- Form 3 -->
+  <h2>FORM NO 3</h2>
+  <form onsubmit="alert('Form 3 submitted successfully!'); return false;">
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob" required><br><br>
+
+    <label for="age">Age:</label><br>
+    <input type="number" id="age" name="age" min="1" max="120" placeholder="Enter your Age" required><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male" required>
+    <label for="male">Male</label><br>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label><br>
+    <input type="radio" id="other" name="gender" value="other">
+    <label for="other">Other</label><br><br>
+
+    <label for="nationality">Nationality:</label><br>
+    <input list="nationalities" id="nationality" name="nationality" placeholder="Type to search nationality..."
+      required>
+    <datalist id="nationalities">
+      <option value="Indian">
+      <option value="American">
+      <option value="British">
+      <option value="Canadian">
+      <option value="Australian">
+      <option value="German">
+      <option value="French">
+      <option value="Japanese">
+      <option value="Brazilian">
+      <option value="South African">
+    </datalist><br><br>
+
+    <input type="submit" value="Submit"><br><br>
+    <input type="reset" value="Reset">
+  </form>
+
+  <hr>
+
+  <!-- Form 4 -->
+  <h2>FORM NO 4</h2>
+  <form onsubmit="alert('Form 4 submitted successfully!'); return false;">
+    <label>Hobbies / Interests (Select at least one):</label><br>
+    <input type="checkbox" id="coding" name="hobbies" value="coding" required>
+    <label for="coding">Coding</label><br>
+    <input type="checkbox" id="reading" name="hobbies" value="reading">
+    <label for="reading">Reading</label><br>
+    <input type="checkbox" id="sports" name="hobbies" value="sports">
+    <label for="sports">Sports</label><br>
+    <input type="checkbox" id="music" name="hobbies" value="music">
+    <label for="music">Music</label><br><br>
+
+    <input type="checkbox" id="terms" name="terms" required>
+    <label for="terms">I agree to the terms and conditions</label><br><br>
+
+    <input type="submit" value="Submit"><br><br>
+    <input type="reset" value="Reset">
+  </form>
+
+  <hr>
+
+  <!-- Form 5 -->
+  <h2>FORM NO 5</h2>
+  <form onsubmit="alert('Form 5 submitted successfully!'); return false;">
+    <label for="course">Select a Course:</label><br>
+    <select id="course" name="course" required>
+      <option value="">-- Choose an Option --</option>
+
+      <optgroup label="Web Development">
+        <option value="html">HTML &amp; CSS</option>
+        <option value="javascript">JavaScript</option>
+      </optgroup>
+
+      <optgroup label="Programming & Data">
+        <option value="python">Python</option>
+        <option value="java">Java</option>
+        <option value="data-science">Data Science</option>
+      </optgroup>
+    </select><br><br>
+
+    <input type="submit" value="Submit"><br><br>
+    <input type="reset" value="Reset">
+  </form>
+
+  <hr>
+
+  <!-- Form 6 -->
+  <h2>FORM NO 6</h2>
+  <form onsubmit="alert('Form 6 submitted successfully!'); return false;">
+    <label for="message">Message / Comments:</label><br>
+    <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here..."
+      required></textarea><br><br>
+
+    <input type="submit" value="Submit"><br><br>
+    <input type="reset" value="Reset">
+  </form>
+
+  <hr>
+  <!-- Form 7 -->
+  <h2>FORM NO 7</h2>
+  <form enctype="multipart/form-data"
+    onsubmit="if(document.getElementById('myfile').files[0].size > 10 * 1024 * 1024) { alert('File size exceeds 10 MB!'); return false; } alert('Form 7 submitted successfully!'); return false;">
+    <label for="myfile">Upload a File (Max 10 MB):</label><br>
+    <input type="file" id="myfile" name="myfile"
+      onchange="if(this.files[0] && this.files[0].size > 10 * 1024 * 1024) { alert('File is larger than 10 MB! Please choose a smaller file.'); this.value = ''; }"
+      required><br><br>
+
+    <input type="submit" value="Submit"><br><br>
+    <input type="reset" value="Reset">
+  </form>
+
+  <!-- Form 8 -->
+  <h2>FORM NO 8</h2>
+  <form enctype="multipart/form-data"
+    onsubmit="alert(document.getElementById('myfiles').files.length + ' file(s) submitted successfully!'); return false;">
+    <label for="myfiles">Upload Multiple Files (Max 10 MB each):</label><br>
+    <input type="file" id="myfiles" name="myfiles[]" multiple
+      onchange="for (let file of this.files) { if (file.size > 10 * 1024 * 1024) { alert(file.name + ' is larger than 10 MB! Please reselect smaller files.'); this.value = ''; break; } }"
+      required><br><br>
+
+    <input type="submit" value="Submit"><br><br>
+    <input type="reset" value="Reset">
+  </form>
+
+</body>
+
+</html>
